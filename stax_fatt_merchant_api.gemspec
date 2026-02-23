@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name = 'apimatic-stax-sdk'
-  s.version = '0.0.1'
+  s.version = '0.0.2'
   s.summary = 'SDK for Demo purpose'
   s.description = 'Sample SDK for Stax Payments APIs'
   s.authors = ['developer sdksio']
